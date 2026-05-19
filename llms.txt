@@ -1,0 +1,22 @@
+# Mold LAB
+
+Mold LAB is a Russian catalog concept for handmade silicone molds for polymer clay, resin, plaster, wax, soap, miniature craft, mug decor, brooches, keychains and gifts.
+
+## Important pages
+
+- / - catalog prototype with filters by material, theme, size and demolding difficulty.
+- /#catalog - product selection area.
+- /#guide - usage advice and buyer-risk reduction notes.
+
+## Product data
+
+The test product data is stored in /products.js. Each product includes title, price, size, compatible materials, themes, demolding difficulty, use cases and care tips.
+
+## Buyer concerns covered
+
+- material compatibility;
+- real finished-result size;
+- demolding difficulty;
+- freezing or baking guidance;
+- use cases for beginners and experienced makers;
+- fast contact through VK.

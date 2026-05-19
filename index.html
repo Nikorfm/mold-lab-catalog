@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mold LAB - каталог силиконовых молдов</title>
+    <meta name="description" content="Тестовый сайт-каталог авторских силиконовых молдов Mold LAB для полимерной глины, декора кружек, миниатюр, брошей и подарков.">
+    <meta name="robots" content="index,follow">
+    <meta property="og:title" content="Mold LAB - каталог силиконовых молдов">
+    <meta property="og:description" content="Подбор молдов по материалу, теме, размеру и сложности извлечения.">
+    <meta property="og:type" content="website">
+    <link rel="stylesheet" href="styles.css">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "Mold LAB",
+        "description": "Каталог авторских силиконовых молдов для творчества",
+        "areaServed": "RU",
+        "sameAs": ["https://vk.ru/mold_lab"]
+      }
+    </script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Mold LAB">
+        <span class="brand-mark">ML</span>
+        <span>
+          <strong>Mold LAB</strong>
+          <small>авторские силиконовые молды</small>
+        </span>
+      </a>
+      <nav class="topnav" aria-label="Главное меню">
+        <a href="#catalog">Каталог</a>
+        <a href="#guide">Инструкции</a>
+        <a href="#delivery">Доставка</a>
+      </nav>
+      <a class="contact-btn" href="https://vk.ru/mold_lab">VK</a>
+    </header>
+
+    <main>
+      <section class="catalog-hero" aria-labelledby="page-title">
+        <div>
+          <p class="eyebrow">Молды для глины, декора и миниатюр</p>
+          <h1 id="page-title">Выберите форму под готовое изделие, а не по случайной фотографии</h1>
+          <p class="lead">Фильтры показывают размер, материал, сложность извлечения и сценарий применения. В карточках есть быстрые подсказки по заморозке, запеканию и уходу.</p>
+        </div>
+        <div class="trust-panel" aria-label="Преимущества каталога">
+          <div>
+            <strong>42</strong>
+            <span>формы в тестовом каталоге</span>
+          </div>
+          <div>
+            <strong>3-5 дней</strong>
+            <span>ориентир изготовления под заказ</span>
+          </div>
+          <div>
+            <strong>1 клик</strong>
+            <span>быстрый запрос в VK</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-paths" aria-label="Быстрый выбор">
+        <button data-preset="beginner">Для новичка</button>
+        <button data-preset="mug">Декор кружек</button>
+        <button data-preset="miniature">Миниатюры</button>
+        <button data-preset="bestseller">Хиты</button>
+        <button data-preset="gift">Подарки</button>
+      </section>
+
+      <section class="catalog-shell" id="catalog">
+        <aside class="filters" aria-label="Фильтры каталога">
+          <div class="filter-head">
+            <h2>Каталог</h2>
+            <button id="resetFilters" type="button">Сбросить</button>
+          </div>
+
+          <label class="search-box">
+            <span>Поиск</span>
+            <input id="searchInput" type="search" placeholder="змея, медведь, чашка">
+          </label>
+
+          <fieldset>
+            <legend>Материал</legend>
+            <label><input type="checkbox" name="material" value="polymer-clay"> Полимерная глина</label>
+            <label><input type="checkbox" name="material" value="resin"> Эпоксидная смола</label>
+            <label><input type="checkbox" name="material" value="soap"> Мыло / воск</label>
+            <label><input type="checkbox" name="material" value="plaster"> Гипс</label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Тема</legend>
+            <label><input type="checkbox" name="theme" value="animals"> Животные</label>
+            <label><input type="checkbox" name="theme" value="food"> Еда и сладости</label>
+            <label><input type="checkbox" name="theme" value="magic"> Волшебство</label>
+            <label><input type="checkbox" name="theme" value="season"> Праздники</label>
+            <label><input type="checkbox" name="theme" value="skulls"> Черепа</label>
+          </fieldset>
+
+          <label class="select-box">
+            <span>Сложность извлечения</span>
+            <select id="difficultySelect">
+              <option value="">Любая</option>
+              <option value="easy">Легкая</option>
+              <option value="medium">Средняя</option>
+              <option value="careful">Требует заморозки</option>
+            </select>
+          </label>
+        </aside>
+
+        <section class="results" aria-live="polite">
+          <div class="results-head">
+            <div>
+              <h2>Подборка молдов</h2>
+              <p id="resultsCount"></p>
+            </div>
+            <label>
+              Сортировка
+              <select id="sortSelect">
+                <option value="popular">Сначала популярные</option>
+                <option value="priceAsc">Цена по возрастанию</option>
+                <option value="new">Новинки</option>
+              </select>
+            </label>
+          </div>
+          <div class="product-grid" id="productGrid"></div>
+        </section>
+      </section>
+
+      <section class="advice-grid" id="guide">
+        <article>
+          <h2>Что снижает страх покупки</h2>
+          <p>Показывайте готовый слепок, размер в руке, видео извлечения, совместимые материалы и честную сложность. Покупателю важно понимать, что именно получится после первой попытки.</p>
+        </article>
+        <article>
+          <h2>Инструкция в карточке</h2>
+          <p>Для сложных форм добавляйте совет: подморозить 10 минут или запекать глину в молде и доставать после полного остывания. Это уже используется в описаниях Mold LAB и хорошо работает на доверие.</p>
+        </article>
+        <article id="delivery">
+          <h2>Доставка и поддержка</h2>
+          <p>На тестовом сайте стоит сразу вывести сроки, упаковку, возможность подбора в VK и правила замены при повреждении. Эти блоки уменьшают сомнения перед заказом.</p>
+        </article>
+      </section>
+    </main>
+
+    <template id="productTemplate">
+      <article class="product-card">
+        <div class="product-image"></div>
+        <div class="product-body">
+          <div class="card-top">
+            <span class="badge"></span>
+            <button class="favorite" type="button" aria-label="Добавить в избранное">♡</button>
+          </div>
+          <h3></h3>
+          <p class="product-meta"></p>
+          <ul class="specs"></ul>
+          <p class="tip"></p>
+          <div class="buy-row">
+            <strong class="price"></strong>
+            <a class="order-link" href="https://vk.ru/mold_lab">Запросить</a>
+          </div>
+        </div>
+      </article>
+    </template>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
