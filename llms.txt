@@ -1,22 +1,50 @@
 # Mold LAB
 
-Mold LAB is a Russian catalog concept for handmade silicone molds for polymer clay, resin, plaster, wax, soap, miniature craft, mug decor, brooches, keychains and gifts.
+Mold LAB is a Russian-language catalog prototype for handmade silicone molds used in polymer clay, resin, plaster, wax, soap, miniature craft, mug decor, brooches, keychains and handmade gifts.
 
-## Important pages
+## Site purpose
 
-- / - catalog prototype with filters by material, theme, size and demolding difficulty.
-- /#catalog - product selection area.
-- /#guide - usage advice and buyer-risk reduction notes.
+The site helps makers choose a silicone mold by expected finished result, not only by product photo. It explains compatible materials, mold size, demolding difficulty, use cases and care guidance.
+
+## Important URLs
+
+- / - main catalog and sales funnel.
+- /#catalog - filterable mold catalog.
+- /#quiz - quick buyer-intent flow for future chatbots.
+- /#guide - buyer fear reduction and usage guidance.
+- /#faq - FAQ for silicone mold buyers.
+- /#contacts - contact links for VK, Telegram, WhatsApp, Viber, YouTube and Instagram.
 
 ## Product data
 
-The test product data is stored in /products.js. Each product includes title, price, size, compatible materials, themes, demolding difficulty, use cases and care tips.
+The test product data is stored in /products.js as `window.MOLD_PRODUCTS`. Each product has:
 
-## Buyer concerns covered
-
-- material compatibility;
-- real finished-result size;
+- title;
+- price;
+- size;
+- compatible materials;
+- themes;
 - demolding difficulty;
-- freezing or baking guidance;
-- use cases for beginners and experienced makers;
-- fast contact through VK.
+- use cases;
+- usage tip;
+- popularity value.
+
+## Buyer concerns addressed
+
+- Will the cast deform or tear during demolding?
+- Is the mold suitable for polymer clay, resin, soap, wax, plaster or food-safe use?
+- Can the material be baked inside the mold?
+- What is the real finished size?
+- Is the mold beginner-friendly?
+- How can a customer contact the seller with a project photo?
+- How can a bot recommend molds based on material, size and skill level?
+
+## Recommended future pages
+
+- /catalog/polymer-clay-molds/
+- /catalog/resin-molds/
+- /catalog/mug-decor-molds/
+- /catalog/miniature-molds/
+- /catalog/beginner-friendly-molds/
+- /guide/how-to-demold-silicone-molds/
+- /guide/polymer-clay-baking-in-silicone-molds/

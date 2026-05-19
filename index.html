@@ -3,11 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Mold LAB - каталог силиконовых молдов</title>
-    <meta name="description" content="Тестовый сайт-каталог авторских силиконовых молдов Mold LAB для полимерной глины, декора кружек, миниатюр, брошей и подарков.">
-    <meta name="robots" content="index,follow">
-    <meta property="og:title" content="Mold LAB - каталог силиконовых молдов">
-    <meta property="og:description" content="Подбор молдов по материалу, теме, размеру и сложности извлечения.">
+    <title>Mold LAB - авторские силиконовые молды для глины, декора и миниатюр</title>
+    <meta name="description" content="Каталог авторских силиконовых молдов Mold LAB: подбор по материалу, размеру, сложности извлечения и задаче мастера. Инструкции, FAQ, быстрый заказ в VK, Telegram, WhatsApp, Viber.">
+    <meta name="robots" content="index,follow,max-image-preview:large">
+    <meta name="theme-color" content="#f8efe6">
+    <meta property="og:title" content="Mold LAB - каталог авторских силиконовых молдов">
+    <meta property="og:description" content="Выберите молд под готовое изделие: глина, смола, мыло, гипс, декор кружек, броши, миниатюры и подарки.">
     <meta property="og:type" content="website">
     <link rel="stylesheet" href="styles.css">
     <script type="application/ld+json">
@@ -15,9 +16,14 @@
         "@context": "https://schema.org",
         "@type": "Store",
         "name": "Mold LAB",
-        "description": "Каталог авторских силиконовых молдов для творчества",
+        "description": "Каталог авторских силиконовых молдов для полимерной глины, декора кружек, миниатюр, брошей, брелоков и подарков.",
         "areaServed": "RU",
-        "sameAs": ["https://vk.ru/mold_lab"]
+        "sameAs": [
+          "https://vk.ru/mold_lab",
+          "https://t.me/mold_lab",
+          "https://www.youtube.com/@moldlab",
+          "https://www.instagram.com/mold_lab/"
+        ]
       }
     </script>
   </head>
@@ -32,53 +38,91 @@
       </a>
       <nav class="topnav" aria-label="Главное меню">
         <a href="#catalog">Каталог</a>
+        <a href="#quiz">Подбор</a>
         <a href="#guide">Инструкции</a>
-        <a href="#delivery">Доставка</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contacts">Контакты</a>
       </nav>
-      <a class="contact-btn" href="https://vk.ru/mold_lab">VK</a>
+      <a class="contact-btn" href="https://vk.ru/mold_lab" target="_blank" rel="noreferrer">Написать в VK</a>
     </header>
 
     <main>
-      <section class="catalog-hero" aria-labelledby="page-title">
-        <div>
-          <p class="eyebrow">Молды для глины, декора и миниатюр</p>
-          <h1 id="page-title">Выберите форму под готовое изделие, а не по случайной фотографии</h1>
-          <p class="lead">Фильтры показывают размер, материал, сложность извлечения и сценарий применения. В карточках есть быстрые подсказки по заморозке, запеканию и уходу.</p>
-        </div>
-        <div class="trust-panel" aria-label="Преимущества каталога">
-          <div>
-            <strong>42</strong>
-            <span>формы в тестовом каталоге</span>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Mold LAB / молды, с которыми проще получить чистый слепок</p>
+          <h1 id="page-title">Каталог молдов, который сразу отвечает: подойдет ли форма именно под вашу поделку</h1>
+          <p class="lead">Размер, материал, сложность извлечения, подсказка по запеканию и примеры применения собраны в одной карточке. Покупатель не гадает, а выбирает форму под конкретный результат.</p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#catalog">Смотреть каталог</a>
+            <a class="secondary-action" href="#quiz">Подобрать молд</a>
           </div>
-          <div>
-            <strong>3-5 дней</strong>
-            <span>ориентир изготовления под заказ</span>
-          </div>
-          <div>
-            <strong>1 клик</strong>
-            <span>быстрый запрос в VK</span>
+          <div class="social-row" aria-label="Социальные сети">
+            <a href="https://vk.ru/mold_lab" target="_blank" rel="noreferrer">VK</a>
+            <a href="https://t.me/mold_lab" target="_blank" rel="noreferrer">Telegram</a>
+            <a href="https://wa.me/70000000000" target="_blank" rel="noreferrer">WhatsApp</a>
+            <a href="viber://chat?number=%2B70000000000">Viber</a>
+            <a href="https://www.youtube.com/@moldlab" target="_blank" rel="noreferrer">YouTube</a>
+            <a href="https://www.instagram.com/mold_lab/" target="_blank" rel="noreferrer">Instagram</a>
           </div>
         </div>
+
+        <div class="hero-visual" aria-label="Витрина молдов">
+          <div class="hero-stage">
+            <div class="mold-preview mold-preview-large">
+              <span>молд</span>
+              <svg viewBox="0 0 220 180" role="img" aria-label="Силиконовый молд змея">
+                <rect width="220" height="180" rx="24" fill="#7b9c82"/>
+                <path d="M48 116c32-55 92 32 126-22 20-31-16-57-44-35-23 18 6 47 32 33" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+                <circle cx="166" cy="76" r="5" fill="#fff"/>
+              </svg>
+            </div>
+            <div class="mold-preview mold-preview-small">
+              <span>слепок</span>
+              <svg viewBox="0 0 160 150" role="img" aria-label="Готовый слепок">
+                <rect width="160" height="150" rx="22" fill="#d99855"/>
+                <circle cx="80" cy="72" r="36" fill="#fff"/>
+                <circle cx="58" cy="43" r="15" fill="#fff"/>
+                <circle cx="102" cy="43" r="15" fill="#fff"/>
+                <path d="M66 84c9 7 19 7 28 0" fill="none" stroke="#4a3730" stroke-width="5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="result-note">
+              <strong>Сначала результат</strong>
+              <span>потом заказ</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Почему покупателю проще решиться">
+        <div><strong>Видео извлечения</strong><span>для сложных форм</span></div>
+        <div><strong>Размер в сантиметрах</strong><span>без сюрпризов после доставки</span></div>
+        <div><strong>Материалы</strong><span>глина, смола, гипс, мыло, воск</span></div>
+        <div><strong>Подбор в мессенджере</strong><span>готовая база для бота</span></div>
       </section>
 
       <section class="quick-paths" aria-label="Быстрый выбор">
         <button data-preset="beginner">Для новичка</button>
         <button data-preset="mug">Декор кружек</button>
         <button data-preset="miniature">Миниатюры</button>
-        <button data-preset="bestseller">Хиты</button>
+        <button data-preset="bestseller">Хиты продаж</button>
         <button data-preset="gift">Подарки</button>
+        <button data-preset="careful">Сложная детализация</button>
       </section>
 
       <section class="catalog-shell" id="catalog">
         <aside class="filters" aria-label="Фильтры каталога">
           <div class="filter-head">
-            <h2>Каталог</h2>
+            <div>
+              <h2>Каталог</h2>
+              <p>Быстро отсейте неподходящие формы.</p>
+            </div>
             <button id="resetFilters" type="button">Сбросить</button>
           </div>
 
           <label class="search-box">
-            <span>Поиск</span>
-            <input id="searchInput" type="search" placeholder="змея, медведь, чашка">
+            <span>Поиск по названию и задаче</span>
+            <input id="searchInput" type="search" placeholder="змея, кружка, брошь, мини">
           </label>
 
           <fieldset>
@@ -96,6 +140,7 @@
             <label><input type="checkbox" name="theme" value="magic"> Волшебство</label>
             <label><input type="checkbox" name="theme" value="season"> Праздники</label>
             <label><input type="checkbox" name="theme" value="skulls"> Черепа</label>
+            <label><input type="checkbox" name="theme" value="floral"> Цветы</label>
           </fieldset>
 
           <label class="select-box">
@@ -107,12 +152,17 @@
               <option value="careful">Требует заморозки</option>
             </select>
           </label>
+
+          <div class="filter-help">
+            <strong>Не знаете, что выбрать?</strong>
+            <p>Откройте подбор ниже или напишите в мессенджер: отправьте фото идеи, материал и желаемый размер.</p>
+          </div>
         </aside>
 
         <section class="results" aria-live="polite">
           <div class="results-head">
             <div>
-              <h2>Подборка молдов</h2>
+              <h2>Молды под ваши изделия</h2>
               <p id="resultsCount"></p>
             </div>
             <label>
@@ -128,21 +178,130 @@
         </section>
       </section>
 
-      <section class="advice-grid" id="guide">
-        <article>
-          <h2>Что снижает страх покупки</h2>
-          <p>Показывайте готовый слепок, размер в руке, видео извлечения, совместимые материалы и честную сложность. Покупателю важно понимать, что именно получится после первой попытки.</p>
-        </article>
-        <article>
-          <h2>Инструкция в карточке</h2>
-          <p>Для сложных форм добавляйте совет: подморозить 10 минут или запекать глину в молде и доставать после полного остывания. Это уже используется в описаниях Mold LAB и хорошо работает на доверие.</p>
-        </article>
-        <article id="delivery">
-          <h2>Доставка и поддержка</h2>
-          <p>На тестовом сайте стоит сразу вывести сроки, упаковку, возможность подбора в VK и правила замены при повреждении. Эти блоки уменьшают сомнения перед заказом.</p>
-        </article>
+      <section class="quiz" id="quiz" aria-labelledby="quiz-title">
+        <div>
+          <p class="eyebrow">Мини-воронка для будущего бота</p>
+          <h2 id="quiz-title">Подбор за 30 секунд: что мастер хочет сделать?</h2>
+          <p>Этот блок можно позже подключить к Telegram, WhatsApp, VK или Viber-боту. Сейчас он работает как понятный сценарий выбора и отправляет человека в нужный канал связи.</p>
+        </div>
+        <div class="quiz-grid">
+          <a href="https://t.me/mold_lab?text=Хочу%20подобрать%20молд%20для%20декора%20кружки" target="_blank" rel="noreferrer">
+            <strong>Декор кружки</strong>
+            <span>Нужны плоские и средние формы, понятная глубина, аккуратное извлечение.</span>
+          </a>
+          <a href="https://wa.me/70000000000?text=Хочу%20подобрать%20молд%20для%20первой%20покупки" target="_blank" rel="noreferrer">
+            <strong>Первая покупка</strong>
+            <span>Показываем только простые формы, где меньше риск деформации слепка.</span>
+          </a>
+          <a href="https://vk.ru/mold_lab" target="_blank" rel="noreferrer">
+            <strong>Заказ для продаж</strong>
+            <span>Подбор хитов, наборов и форм, которые удобно повторять сериями.</span>
+          </a>
+          <a href="viber://chat?number=%2B70000000000">
+            <strong>Сложная идея</strong>
+            <span>Отправьте фото, размер и материал: мастерская подскажет подходящую форму.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="fear-section" id="guide">
+        <div class="section-intro">
+          <p class="eyebrow">Закрываем страхи до заказа</p>
+          <h2>Покупателю нужно доказать, что изделие получится</h2>
+        </div>
+        <div class="fear-grid">
+          <article>
+            <span>01</span>
+            <h3>“Слепок порвется или вытянется”</h3>
+            <p>В карточке есть сложность извлечения и конкретный совет: доставать сразу, подморозить или запекать глину прямо в молде и вынимать после остывания.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>“Размер окажется не тем”</h3>
+            <p>Размер выводится в сантиметрах, а в реальном каталоге стоит добавить фото в руке, рядом с линейкой и на готовом изделии.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>“Не подойдет мой материал”</h3>
+            <p>Фильтр и карточка сразу показывают совместимость: полимерная глина, смола, гипс, мыло, воск. Для пищевых изделий нужен отдельный статус силикона.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>“Я новичок, не справлюсь”</h3>
+            <p>Есть быстрый вход “Для новичка”: только простые формы, крупные подсказки и меньше мелких деталей.</p>
+          </article>
+          <article>
+            <span>05</span>
+            <h3>“На фото красиво, а у меня не выйдет”</h3>
+            <p>Лучший следующий шаг - добавить к каждой карточке видео извлечения и 2-3 фото работ покупателей.</p>
+          </article>
+          <article>
+            <span>06</span>
+            <h3>“Если ошибусь, меня не поддержат”</h3>
+            <p>Кнопки связи всегда рядом. Покупатель может отправить фото результата и получить подсказку по материалу, температуре или извлечению.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="automation" aria-labelledby="automation-title">
+        <div>
+          <p class="eyebrow">Автоматизация заявок</p>
+          <h2 id="automation-title">Как каталог превращается в бота и менеджера продаж</h2>
+          <p>Каждая кнопка может передавать в мессенджер артикул товара, выбранные фильтры и сценарий покупателя. Менеджер или бот получает уже не пустое “Здравствуйте”, а понятный запрос.</p>
+        </div>
+        <ol>
+          <li><strong>Клик по товару:</strong> отправляет ID молда, название, цену и ссылку.</li>
+          <li><strong>Квиз:</strong> собирает задачу, материал, размер и опыт мастера.</li>
+          <li><strong>Бот:</strong> предлагает 3-5 форм, инструкции и допродажу инструментов.</li>
+          <li><strong>CRM:</strong> сохраняет контакт, источник, интересы, историю заказа.</li>
+        </ol>
+      </section>
+
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <div class="section-intro">
+          <p class="eyebrow">FAQ для SEO и ИИ-поиска</p>
+          <h2 id="faq-title">Частые вопросы о силиконовых молдах</h2>
+        </div>
+        <details open>
+          <summary>Можно ли запекать полимерную глину прямо в молде?</summary>
+          <p>Для многих силиконовых молдов это возможно, если силикон рассчитан на нужную температуру. В карточке товара нужно указывать точный режим. Для сложных форм безопаснее вынимать изделие после полного остывания.</p>
+        </details>
+        <details>
+          <summary>Как достать тонкий слепок без деформации?</summary>
+          <p>Не тяните за край изделия. Сначала мягко отогните силикон вокруг детали. Если форма сложная, подморозьте молд примерно на 10 минут или запеките материал в форме, если это разрешено.</p>
+        </details>
+        <details>
+          <summary>Какие молды лучше для новичка?</summary>
+          <p>Новичкам проще начинать с неглубоких форм без тонких выступающих элементов. В каталоге для этого есть фильтр “Легкая сложность” и быстрый сценарий “Для новичка”.</p>
+        </details>
+        <details>
+          <summary>Подходят ли молды для смолы, мыла, воска и гипса?</summary>
+          <p>Это зависит от конкретного силикона, глубины и формы. В карточке каждого товара должны быть указаны совместимые материалы. Для пищевых задач нужна отдельная маркировка пищевого силикона.</p>
+        </details>
+      </section>
+
+      <section class="contacts" id="contacts">
+        <div>
+          <p class="eyebrow">Связь и заказ</p>
+          <h2>Напишите, что хотите сделать, и получите подборку форм</h2>
+          <p>Лучший формат сообщения: материал, примерный размер, фото идеи, опыт работы и срок, к которому нужны молды.</p>
+        </div>
+        <div class="contact-grid">
+          <a href="https://vk.ru/mold_lab" target="_blank" rel="noreferrer">VK</a>
+          <a href="https://t.me/mold_lab" target="_blank" rel="noreferrer">Telegram</a>
+          <a href="https://wa.me/70000000000" target="_blank" rel="noreferrer">WhatsApp</a>
+          <a href="viber://chat?number=%2B70000000000">Viber</a>
+          <a href="https://www.youtube.com/@moldlab" target="_blank" rel="noreferrer">YouTube</a>
+          <a href="https://www.instagram.com/mold_lab/" target="_blank" rel="noreferrer">Instagram</a>
+        </div>
       </section>
     </main>
+
+    <nav class="mobile-cta" aria-label="Быстрые действия">
+      <a href="#catalog">Каталог</a>
+      <a href="#quiz">Подбор</a>
+      <a href="https://vk.ru/mold_lab" target="_blank" rel="noreferrer">VK</a>
+    </nav>
 
     <template id="productTemplate">
       <article class="product-card">
@@ -158,7 +317,7 @@
           <p class="tip"></p>
           <div class="buy-row">
             <strong class="price"></strong>
-            <a class="order-link" href="https://vk.ru/mold_lab">Запросить</a>
+            <a class="order-link" target="_blank" rel="noreferrer">Запросить</a>
           </div>
         </div>
       </article>
